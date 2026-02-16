@@ -1,0 +1,26 @@
+body{
+  background-color: blueviolet;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  margin: 0%;
+  height: 80vh;
+}
+.container{
+  height: 200px;
+  width: 350px;
+  background-color: wheat;
+  text-align: center;
+  padding-top: 5px;
+ 
+}
+
+button{
+  width: 186px;
+  margin-top: 5px;
+  background-color: blueviolet;
+}
+input{
+  width: 180px;
+  padding: 2px;
+}
